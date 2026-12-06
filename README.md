@@ -1,1 +1,39 @@
-# Facebook-ByPass-System
+# 🚀 Facebook HackerGPT System (Advanced)
+
+**Author:** Alihsan Shourov  
+**Version:** 2.0  
+**Type:** Automated Facebook Account Manager & Attacker  
+
+---
+
+## ✨ Features (ফিচারসমূহ)
+
+এই টুলটি ফেসবুক অ্যাকাউন্ট ম্যানেজমেন্ট এবং অ্যাটাকের জন্য ডিজাইন করা হয়েছে। এতে নিচের সব ফিচার যুক্ত আছে:
+
+1.  **🔐 Single ID Login & Cookie Grab:**  
+    একটি আইডি দিয়ে লগইন করে সরাসরি কুকি (Cookie) গ্রাব করতে পারবেন।
+2.  **🔑 Password Changer:**  
+    লগইন করার পর যেকোনো অ্যাকাউন্টের পাসওয়ার্ড পরিবর্তন করা যাবে।
+3.  **📧 Email/Phone Manager (With OTP Bypass):**  
+    - নতুন ইমেইল বা ফোন নাম্বার অ্যাড করতে পারবেন।
+    - আগের ইমেইল বা ফোন রিমুভ করতে পারবেন।
+    - **OTP Bypass:** নতুন ইমেইল/ফোন যোগ করলে যদি কোড চায়, টার্মিনালে ম্যানুয়ালি কোড বসিয়ে (Bypass) প্রসেস সম্পন্ন করা যাবে।
+4.  **⚡ Bulk Processing:**  
+    একসাথে অনেকগুলো আইডি দিয়ে কুকি গ্রাব বা পাসওয়ার্ড চেঞ্জ করা যাবে।
+5.  **🎨 Beautiful Terminal UI:**  
+    সুন্দর ডিজাইন, কালারফুল টেক্সট এবং `Alihsan Shourov` ব্র্যান্ডিং সব জায়গায়।
+6.  **💾 Auto Save Results:**  
+    সব রেজাল্ট `data` ফোল্ডারে স্বয়ংক্রিয়ভাবে সেভ হয়ে যাবে।
+
+---
+
+## 🛠️ Installation (ইনস্টলেশন)
+
+টুলটি ব্যবহার করার জন্য আপনার সিস্টেমে Python 3 এবং Git ইনস্টল থাকতে হবে।
+
+### Step 1: Git Clone করুন
+টার্মিনালে নিচের কমান্ডটি দিন:
+
+```bash
+git clone https://github.com/MOHAMMAD-SHOUROV/Facebook-ByPass-System
+cd Facebook-HackerGPT-System
