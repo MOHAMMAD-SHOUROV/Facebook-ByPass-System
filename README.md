@@ -62,3 +62,39 @@ Add/Remove Email/Phone: ইমেইল বা ফোন নাম্বার �
 Bulk Process: একসাথে অনেকগুলো আইডি প্রসেস করুন।
 
 Download Results: সেভ করা ফাইলগুলো দেখুন।
+
+---
+
+📝 Notes
+
+Branding: টুলটিতে Alihsan Shourov নাম হার্ডকোড করা আছে, তাই ব্র্যান্ডিং পরিবর্তন করা যাবে না।
+
+OTP Handling: নতুন ইমেইল/ফোন যোগ করার সময় ফেসবুক যদি OTP চায়, টার্মিনালে Enter Code লিখে আপনার দেওয়া কোডটি বসিয়ে দিন।
+
+Stability: টুলটি requests লাইব্রেরি ব্যবহার করে তৈরি, তাই এটি খুব দ্রুত কাজ করে।
+
+📜 License
+Copyright © 2023-2024 Alihsan Shourov. All Rights Reserved.
+text
+ Copy
+
+---
+
+### 💻 কিভাবে ক্লোন এবং ইউজ করবেন (সংক্ষেপে)
+
+1.  **কমান্ড:**
+    ```bash
+    git clone https://github.com/MOHAMMAD-SHOUROV/Facebook-ByPass-System.git
+    cd Facebook-ByPass-System
+    pip install -r requirements.txt
+    python main.py
+    ```
+
+2.  **ব্যবহার:**
+    *   টুল চালানোর পর মেনু থেকে `3` সিলেক্ট করুন।
+    *   UID এবং Password দিন।
+    *   "Add Email" বা "Remove Phone" সিলেক্ট করুন।
+    *   নতুন ইমেইল/ফোন দিন।
+    *   যদি কোড চায়, টার্মিনালে `Enter Code:` লেখা দেখলে আপনার ফোনে আসা কোডটি বসিয়ে Enter চাপুন।
+
+এখন আপনার টুল সম্পূর্ণ রেডি! 🚀
