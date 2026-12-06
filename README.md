@@ -1,4 +1,4 @@
-# 🚀 Facebook HackerGPT System (Advanced)
+# 🚀 Facebook ByPass System (Advanced)
 
 **Author:** Alihsan Shourov  
 **Version:** 2.0  
@@ -35,5 +35,5 @@
 টার্মিনালে নিচের কমান্ডটি দিন:
 
 ```bash
-git clone https://github.com/MOHAMMAD-SHOUROV/Facebook-ByPass-System
-cd Facebook-HackerGPT-System
+git clone [https://github.com/MOHAMMAD-SHOUROV/Facebook-ByPass-System](https://github.com/MOHAMMAD-SHOUROV/Facebook-ByPass-System.git)
+cd Facebook-ByPass-System
