@@ -1,16 +1,16 @@
+import requests
 import os
-import json
 
-DATA_DIR = "data"
+class Downloader:
+    """
+    Simple file downloader (not used in demo but kept for completeness).
+    """
 
-def save_results(success_data, fail_data):
-    if not os.path.exists(DATA_DIR):
-        os.makedirs(DATA_DIR)
-    
-    with open(f"{DATA_DIR}/success_accounts.json", "w") as f:
-        json.dump(success_data, f, indent=4)
-        
-    with open(f"{DATA_DIR}/fail_accounts.json", "w") as f:
-        json.dump(fail_data, f, indent=4)
-        
-    print("[+] Data saved to 'data' folder.")
+    @staticmethod
+    def download(url: str, dest: str):
+        r = requests.get(url, stream=True)
+        r.raise_for_status()
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        with open(dest, "wb") as f:
+            for chunk in r.iter_content(chunk_size=8192):
+                f.write(chunk)
